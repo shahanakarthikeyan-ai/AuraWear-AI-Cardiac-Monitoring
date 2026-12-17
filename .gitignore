@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+aura_*_data.json
+*.tmp
+*_backup.py
+*_before_*.py
+instance/
+.DS_Store
