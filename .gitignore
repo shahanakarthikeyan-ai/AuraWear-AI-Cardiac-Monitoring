@@ -1,12 +1,50 @@
-.venv/
+﻿# Python cache and compiled files
 __pycache__/
 *.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# AuraWear simulated patient data
 aura_*_data.json
+
+# Temporary and backup files
 *.tmp
 *_backup.py
 *_before_*.py
-instance/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.vscode/
+.idea/
 .DS_Store
+
+# Flask
+instance/
+.webassets-cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
